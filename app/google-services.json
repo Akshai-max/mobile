@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550727792240",
+    "project_id": "team-app-bc93f",
+    "storage_bucket": "team-app-bc93f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550727792240:android:223cf0a2a9bb2b572126b5",
+        "android_client_info": {
+          "package_name": "com.example.teamapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwPLOs11Wa5aZvi_l2aZxb6wZrNeJ6LOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
